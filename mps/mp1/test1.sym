@@ -1,0 +1,41 @@
+// Symbol table
+// Scope level 0:
+//	Symbol Name       Page Address
+//	----------------  ------------
+//	R0_OK             3012
+//	R2_OK             3017
+//	R3_OK             301C
+//	R4_OK             3021
+//	R5_OK             3026
+//	R6_OK             302B
+//	BITS              302C
+//	NEG_BITS          302D
+//	R0_BAD            302E
+//	R2_BAD            3046
+//	R3_BAD            305E
+//	R4_BAD            3076
+//	R5_BAD            308E
+//	R6_BAD            30A6
+//	SAVE_R0           30BE
+//	SAVE_R1           30BF
+//	SAVE_R2           30C0
+//	SAVE_R3           30C1
+//	SAVE_R4           30C2
+//	SAVE_R5           30C3
+//	SAVE_R6           30C4
+//	SAVE_R7           30C5
+//	ZERO              30C6
+//	SPACES            30C7
+//	LEAD_TBL          30C8
+//	TRAI_TBL          30D2
+//	PRINT_SLOT        30DC
+//	TENS_LOOP         30E6
+//	TENS_DONE         30EA
+//	PRINT_CENTERED    30FC
+//	LEN_LOOP          3106
+//	LEN_DONE          310D
+//	LEAD              3111
+//	LEAD_DONE         3116
+//	TRAI              3119
+//	TRAI_DONE         311E
+
